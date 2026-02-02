@@ -1,0 +1,190 @@
+-- 기본키가 하나일 경우는 각 컬럼에 명시가 가능하지만, 두개 이상일 경우는 괄호를 사용하여 복합키로 지정해야 함
+
+create table NewBook(
+bookid number(10),
+naverid number(10),
+bookname VARCHAR2(40),
+publisher VARCHAR2(50),
+price number(20),
+primary key(bookid, naverid)
+);
+
+create table newcustomer(
+custid number primary key,
+name varchar2(40),
+address varchar2(40),
+phone varchar2(40)
+);
+
+create table neworders(
+orderid number,
+custid number,
+bookid number,
+saleprice number,
+orderdate date,
+PRIMARY KEY(orderid),
+FOREIGN KEY(custid) references newcustomer(custid) on DELETE CASCADE
+);
+
+-- 테이블 삭제
+drop table newbook; -- references가 설정되어 있지 않아서 잘 삭제됨
+drop table neworders; -- 자식테이블이므로 먼저 삭제해야 newcustomer가 삭제됨
+drop table newcustomer; -- references가 설정되어 있어서 삭제 안됨 즉, 부모테이블이므로 삭제 안됨
+
+
+-- on DELETE CASCADE: 부모테이블에서 데이터를 삭제하면 자식테이블의 데이터가 자동으로 삭제됨
+-- on UPDATE CASCADE: 오라클에서는 지원되지 않고 트리거 기능으로 대체되고 있음
+
+-- ============================================================================
+create table NewBook2(
+bookid number(10),
+naverid number(10),
+bookname VARCHAR2(40),
+publisher VARCHAR2(50),
+price number(20)
+);
+
+create table newcustomer2(
+custid number,
+name varchar2(40),
+address varchar2(40),
+phone varchar2(40)
+);
+
+create table neworders2(
+orderid number,
+custid number,
+bookid number,
+saleprice number,
+orderdate date
+);
+-- =========================================================================
+
+-- 제약조건(primary key 설정(단 제약조건 이름없음))
+alter table NewBook2 add primary key(bookid);
+alter table newcustomer2 add primary key(custid);
+alter table neworders2 add primary key(orderid);
+
+-- 제약조건 해제
+alter table NewBook2 drop CONSTRAINT SYS_C007322;
+alter table newcustomer2 drop CONSTRAINT SYS_C007323;
+alter table neworders2 drop CONSTRAINT SYS_C007324;
+
+-- =========================================================================
+
+-- 제약조건(primary key 설정(단 제약조건 이름부여))
+alter table NewBook2 add CONSTRAINT pk_book primary key(bookid);
+alter table newcustomer2 add CONSTRAINT pk_customer primary key(custid);
+alter table neworders2 add CONSTRAINT pk_orders primary key(orderid);
+
+-- 제약조건 해제
+alter table NewBook2 drop CONSTRAINT pk_book;
+alter table newcustomer2 drop CONSTRAINT pk_customer;
+alter table neworders2 drop CONSTRAINT pk_orders;
+
+-- =========================================================================
+
+-- 제약조건(references)
+alter table neworders2 add CONSTRAINT orders_book
+FOREIGN KEY(bookid) references NewBook2(bookid);
+
+alter table neworders2 add CONSTRAINT orders_customer
+FOREIGN KEY(custid) references newcustomer(custid);
+
+-- 제약조건 해제
+alter table NewBook2 drop CONSTRAINT orders_book;
+alter table newcustomer2 drop CONSTRAINT orders_customer;
+
+-- Null 허용 안함
+alter table NewBook2 modify price number(30) NOT NULL;
+
+-- Table 이름 변경
+select * from NewBook2;
+alter table NewBook2 rename to TB_BOOK;
+select * from TB_BOOK;
+alter table TB_BOOK rename to NewBook2;
+
+-- 속성 추가
+alter table Newbook2 add isbn varchar2(40);
+cccc
+alter table Newbook2 drop COLUMN iss;
+
+
+-- 과제
+create table mother_tbl(
+m_val VARCHAR2(50) --pk
+);
+
+create table child_tbl(
+m_val varchar2(10), 
+c_val varchar2(20) --pk
+);
+
+-- Alter키를 이용하여 primary key 생성
+alter table mother_tbl add primary key(m_val);
+alter table child_tbl add primary key(c_val);
+
+-- References 제약조건(이름은 mother_child_FK) 단.on DELETE CASCADE
+alter table child_tbl add CONSTRAINT  mother_child_FK
+FOREIGN KEY(m_val) references mother_tbl(m_val) on DELETE CASCADE;
+
+-- 각 테이블의 이름 변경(mother, child)
+alter table mother_tbl rename to mother;
+alter table child_tbl rename to child;
+
+-- 각 테이블이 name이라는 컬럼을 추가
+alter table mother add m_name VARCHAR2(20);
+alter table child add c_name VARCHAR2(20);
+
+-- mother에 m_val의 타입을 VARCHAR2(20)으로 변경
+alter table mother modify m_val VARCHAR2(20);
+
+desc mother;
+desc child;
+
+select * from mother;
+select * from child;
+insert into mother values('A','A값1');
+insert into mother values('B','B값1');
+----------------------------------------------
+insert into child values('A','a','a값1');
+insert into child values('A','a','a값2'); --pk인 c_val 값이 중복되어 에러
+insert into child values('A','aa','a값2'); -- 가능
+
+insert into child values('B','b','b값1');
+insert into child values('B','bb','bb값1');
+
+----------------------------------------------
+delete from mother where m_val='A';
+
+select * from mother;
+select * from child;
+
+-- UNIQUE : 중복데이터 입력 불가능
+-- DEFAULT : 입력값이 없을경우 가격을 입력하지 않으면 자동으로 설정
+-- check : 직접입력시 최소 금액
+
+create table bookinfo(
+isbn VARCHAR2(13) UNIQUE, --고유 isbn, 중복 입력 불가능으로 설정
+title VARCHAR2(100) NOT NULL, --책제목은 반드시 입력해야 함
+author VARCHAR2(50),
+price number(10) DEFAULT 10000 check(price >= 5000), -- 가격을 입력할 경우 최소 5000원 이상만 가능
+publisher VARCHAR2(50)
+);
+
+INSERT INTO BookInfo (isbn, title, author, publisher)
+VALUES ('9781234567890', '자바의 정석', '남궁성', '도우출판');
+
+select * from BookInfo;
+
+-- price를 6000으로 직접 입력 (조건 통과)
+INSERT INTO BookInfo (isbn, title, author, price, publisher)
+VALUES ('9781234567891', 'SQL 첫걸음', '홍길동', 6000, '한빛미디어');
+
+-- isbn 중복으로 제약조건에 위배됨(에러)
+INSERT INTO BookInfo (isbn, title, author, price, publisher)
+VALUES ('9781234567891', 'SQL 심화', '나수진', 12000, '한빛미디어');
+
+-- 오류: price가 3000으로 입력되면 CHECK 제약 위반 (에러 발생)
+INSERT INTO BookInfo (isbn, title, author, price, publisher)
+VALUES ('9781234567892', '파이썬 입문', '이순신', 3000, '이지스퍼블리싱');

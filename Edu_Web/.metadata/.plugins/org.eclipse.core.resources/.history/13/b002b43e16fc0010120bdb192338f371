@@ -1,0 +1,57 @@
+/* 기구 선택 */
+.equipment-section {
+  padding: 20px 0;
+}
+
+.equipment-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.equipment-wrapper {
+  display: flex;
+  gap: 30px;
+}
+
+.equipment-card {
+  width: 420px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.equipment-filter button {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 12px;
+  margin-right: 6px;
+}
+
+.equipment-filter .active {
+  background: #111;
+  color: #fff;
+}
+
+.equipment-item {
+  display: flex;
+  align-items: center;
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.equipment-item img {
+  width: 80px;
+  margin-left: auto;
+}
+
+.routine-start-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  background: yellow;
+  border: none;
+  border-radius: 14px;
+  font-weight: bold;
+}

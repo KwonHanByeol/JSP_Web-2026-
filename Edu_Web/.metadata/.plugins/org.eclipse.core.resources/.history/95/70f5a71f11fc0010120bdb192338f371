@@ -1,0 +1,117 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+    <!DOCTYPE html>
+    <html lang="ko">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>기구선택</title>
+        <link rel="stylesheet" href="./assets/css/defaultCss.css">
+        <link rel="stylesheet" href="./assets/css/index.css?v=<%= System.currentTimeMillis() %>">
+    </head>
+
+    <body class="equipment">
+        <%@ include file="./templets/header.jsp" %>
+        <!-- 왼쪽 컬럼: 기구선택 -->
+        <div class="left-column">
+        <div class="main-card routine-card">
+        <h1 class="main-card-header">기구선택</h1>
+        <div class="equipment-wrap">
+        <div class="routine-list">
+        <div class="routine-item">
+        <span class="routine-star">☆</span>
+        <div class="routine-info">
+        <div class="routine-name">바벨 스쿼트</div>
+        <div class="routine-sets">5X5</div>
+        </div>
+        <button class="change-btn">change</button>
+        </div>
+                                         
+
+        <!-- 왼쪽 카드 -->
+        <div class="equip-card">
+          <div class="filter">
+            <button class="on">초급</button>
+            <button>중급</button>
+            <button>고급</button>
+            <button>즐겨찾기</button>
+          </div>
+
+          <form>
+            <div class="item">
+              <input type="checkbox">
+              <div class="info">
+                <p class="name">벤치프레스</p>
+                <p class="detail">180 lbs x 5 REPS x 3 SETS</p>
+              </div>
+              <img src="img/bench.png">
+            </div>
+
+            <div class="item">
+              <input type="checkbox">
+              <div class="info">
+                <p class="name">벤치프레스</p>
+                <p class="detail">180 lbs x 5 REPS x 3 SETS</p>
+              </div>
+              <img src="img/bench.png">
+            </div>
+
+            <div class="item">
+              <input type="checkbox">
+              <div class="info">
+                <p class="name">벤치프레스</p>
+                <p class="detail">180 lbs x 5 REPS x 3 SETS</p>
+              </div>
+              <img src="img/bench.png">
+            </div>
+
+            <button class="start-btn">루틴시작</button>
+          </form>
+        </div>
+
+        <!-- 오른쪽 카드 -->
+        <div class="equip-card">
+          <div class="filter">
+            <button>초급</button>
+            <button class="on">중급</button>
+            <button>고급</button>
+            <button>즐겨찾기</button>
+          </div>
+
+          <form>
+            <div class="item">
+              <input type="checkbox">
+              <div class="info">
+                <p class="name">랫풀다운</p>
+                <p class="detail">180 lbs x 5 REPS x 3 SETS</p>
+              </div>
+              <img src="img/latpull.png">
+            </div>
+
+            <div class="item">
+              <input type="checkbox">
+              <div class="info">
+                <p class="name">랫풀다운</p>
+                <p class="detail">180 lbs x 5 REPS x 3 SETS</p>
+              </div>
+              <img src="img/latpull.png">
+            </div>
+
+            <div class="item">
+              <input type="checkbox">
+              <div class="info">
+                <p class="name">랫풀다운</p>
+                <p class="detail">180 lbs x 5 REPS x 3 SETS</p>
+              </div>
+              <img src="img/latpull.png">
+            </div>
+
+            <button class="start-btn">루틴시작</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+</div>
+
+    

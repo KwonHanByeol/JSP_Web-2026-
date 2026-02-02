@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Func_Arr</title>
+</head>
+<body>
+	<script>
+		var city = ["Seoul", , "Busan", , "Inchen"]; //공백 리터널 포함
+	    var objcity = new Array("Seoul",  "Busan", "Inchen"); //배열 객체 생성
+	    var x=5;
+		var arr=[100, "Seoul", true, x];
+		function printCity() {
+			var i;
+			for(i=0;i<city.length;i++){
+	            document.write("배열 데이터["+i+"]="+city[i]+"<br/>");
+	         }
+		}
+		
+		function printArr() {
+			var i;
+			for(i=0;i<arr.length;i++){
+	            document.write("배열 데이터["+i+"]="+arr[i]+"<br/>");
+	         }
+		}
+		
+		printCity();
+		document.write("===============================<p/>");
+		printArr();
+	</script>
+		<p>
+	<script>
+		var com = [ 95, 88, , 72, 68, , 99, 85, 78, 95 ]; //10명중 8명의 점수만 입력됨
+
+		var getAvg;
+		function printAge() {
+			var i, sum = 0;
+			var count = 0; //8
+			var n = com.length;
+			document.write(n + "명의 점수 입력<p/>")
+			
+			for(i=0;i<n;i++){
+				if(com[i] === undefined){
+					// 무시
+				}else{
+					sum+= com[i];
+					count++;
+				}
+			}
+			document.write("점수을 입력한 학생: " + count +"명<p/>")
+	        document.write("총점: " + sum +"<p/>")
+
+	        return (sum/count);
+		}//printAge
+		
+		getAvg = printAge();
+		document.write("평균: " + getAvg +"<p/>")
+	</script>
+</body>
+</html>

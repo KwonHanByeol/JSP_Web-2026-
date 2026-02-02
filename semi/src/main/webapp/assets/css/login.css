@@ -1,0 +1,153 @@
+/* 전체 배경 */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #3f4f63; /* 이미지랑 비슷한 톤 */
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* 배경 로고 크게 */
+.bg-logo {
+  position: absolute;
+  inset: 0;
+  background: url("../resouse/logo2.png") center/700px no-repeat;
+  opacity: 0.25; /* 로고 흐리게 */
+  filter: grayscale(20%);
+  pointer-events: none;
+}
+
+/* 가운데 정렬 */
+.container {
+  position: relative;
+  z-index: 2;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+/* 제목 */
+.title {
+  margin: 0 0 20px 0;
+  font-size: 70px;
+  color: #f1f1f1;
+  letter-spacing: 2px;
+  font-weight: 800;
+  text-transform: uppercase;
+    /* 흐리게 */
+}
+.title .sub{
+  font-size: 20px;
+  margin-left: 6px;
+  opacity: 0.7;
+}
+
+
+/* 로그인 카드 */
+.login-card {
+  width: 520px;
+  background: rgba(255, 255, 255, 0.72);
+  border-radius: 14px;
+  padding: 20px 22px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  backdrop-filter: blur(5px);
+  transition: opacity 0.2s ease;
+}
+.login-card:hover{
+  opacity: 0.9;
+}
+
+/* input 필드 */
+.field {
+  margin-bottom: 14px;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.field input {
+  width: 100%;
+  height: 38px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.2);
+  outline: none;
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+/* Sign In 버튼 */
+.btn-login {
+  width: 100%;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background: #2e2e2e;
+  color: #ffcc00;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.btn-login:hover {
+  opacity: 0.9;
+}
+
+/* forgot */
+.forgot {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #333;
+  text-decoration: underline;
+}
+
+/* 아래 버튼 */
+.bottom-buttons {
+  display: flex;
+  width: 520px;
+  margin-top: 18px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.btn-bottom {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+  background: #2e2e2e;
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.btn-bottom.active {
+  background: #f1f1f1;
+  color: #1d1d1d;
+}
+
+.btn-bottom:hover {
+  opacity: 0.95;
+}
+
+.field textarea {
+  width: 100%;
+  height: 70px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.2);
+  outline: none;
+  padding: 10px 12px;
+  box-sizing: border-box;
+  resize: none;
+  font-family: Arial, sans-serif;
+}

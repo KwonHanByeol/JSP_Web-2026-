@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>VarLet</title>
+</head>
+<body>
+<script>
+function testVar() {
+	if (true) {
+		var a=10;
+	}
+	
+	console.log(a);
+}
+
+function testLet() {
+	if (true) {
+		let b=10;
+	}
+	
+	console.log(b);
+}
+
+testVar();
+//testLet(); //ERROR: 서버에 전송 안됨
+
+//console.log(x); //undefined
+//var x=5;
+
+//ERROR
+//console.log(y);
+//let y=5;
+
+var z=1;
+var z=2; //재 선언이 됨
+console.log(z);
+
+//let v=1;
+//let v=2; //재 선언이 안됨
+
+</script>
+</body>
+</html>

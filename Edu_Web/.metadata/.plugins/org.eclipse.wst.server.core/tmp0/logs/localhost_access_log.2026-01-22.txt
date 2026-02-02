@@ -1,0 +1,8 @@
+127.0.0.1 - - [22/Jan/2026:09:44:34 +0900] "GET / HTTP/1.1" 404 808
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:09:44:35 +0900] "GET /Web_Edu_Step1/11_event.html HTTP/1.1" 200 827
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:09:44:35 +0900] "GET /favicon.ico HTTP/1.1" 404 819
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:09:44:40 +0900] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 864
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:09:49:29 +0900] "GET /Web_Edu_Step1/12_check.html HTTP/1.1" 200 876
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:09:55:29 +0900] "GET /Web_Edu_Step1/13_option.html HTTP/1.1" 200 1206
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:10:04:26 +0900] "GET /Web_Edu_Step1/14_select.html HTTP/1.1" 200 802
+0:0:0:0:0:0:0:1 - - [22/Jan/2026:10:04:34 +0900] "GET /Web_Edu_Step1/14_select.html HTTP/1.1" 304 -

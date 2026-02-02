@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>EventListener</title>
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+		var button=document.getElementById("myButton");
+		button.addEventListener('click', function(){
+			document.body.style.background="blue";
+		});
+		
+	});
+	</script>
+	</head>
+	<body>
+		<button id="myButton">배경색 변경</button>
+	</body>
+</html>

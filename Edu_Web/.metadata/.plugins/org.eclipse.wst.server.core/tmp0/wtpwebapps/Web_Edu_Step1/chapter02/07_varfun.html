@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VarFun</title>
+</head>
+<body>
+<script>
+		function getGrade() {
+			var kor = 95; //지역변수
+			document.write("국어 점수: " + kor + "<br/>");
+		}
+
+		var kor = 100;
+		getGrade();
+		document.write("========================<br/>");
+		document.write("국어 점수: " + kor + "<br/>");
+		document.write("========================<br/>");
+		function getGrade1() {
+			var kor1 = 95; //지역변수
+		}
+		
+		getGrade1();
+		document.write("지역변수는 외부에서 사용이 불가능하다.<br/>");
+		//document.write("국어 점수: " + kor1 + "<br/>");
+		
+		function getGrade2() {
+			var kor2 = 95; //지역변수
+			return kor2;
+		}
+		
+		getkor=getGrade2();
+		document.write("국어 점수: " + getkor + "<br/>");
+		
+		
+	</script>
+</body>
+</html>

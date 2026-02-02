@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Change</title>
+
+<script>
+	function addElement() {
+		let newParagraph = document.createElement("p"); //<p>
+		newParagraph.textContent = "This is a new paragragh";
+		let myDiv = document.getElementById("myDiv");
+		myDiv.appendChild(newParagraph);
+	}
+	function add() {
+	    var img = document.createElement('img');
+	    img.src = './resource/html5.jpg'; //img.setAttribute=('src', 'html5.jpg');
+	    img.width = 100;
+	    img.setAttribute('height', 122);
+	    document.body.appendChild(img);
+	};
+</script>
+</head>
+<body>
+	<div id="myDiv"></div>
+	
+	<button onclick="addElement()">Add Element</button>
+	<hr>
+	<a href="#" onclick="add()">[이미지 추가]</a>
+</body>
+</html>

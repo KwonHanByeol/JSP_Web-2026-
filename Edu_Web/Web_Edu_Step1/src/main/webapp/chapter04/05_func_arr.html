@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Function_Array</title>
+</head>
+<body>
+	<script>
+		var kdata = ['서울', '부산', '구포', '대구', '대전'];
+	    var str1 = kdata.splice(1, 2)
+	    document.write("삭제 데이터 : " + str1 + "<p/>"); //부산 구포
+	    document.write("남은 데이터 : " + kdata + "<p/>"); //서울 대구 대전
+	  
+	    var str2 = kdata.splice(1, 1, '강릉', '세종') //삭제한 자리에 데이터 추가
+	    document.write("삭제 데이터 : " + str2 + "<p/>"); //대구
+	    document.write("남은 데이터 : " + kdata + "<p/>"); //서울 강릉 세종 대전 
+	    
+	    var str3 = kdata.splice(1, 0, '울산') //삭제한 자리에 데이터 추가
+	    document.write("삭제 데이터 : " + str3 + "<p/>"); //[]
+	    document.write("남은 데이터 : " + kdata + "<p/>"); //서울 울산 강릉 세종 대전 
+	    
+	    var str4 = kdata.splice(2, Number.MAX_VALUE) //2부터 끝까지 다 삭제
+	    document.write("삭제 데이터 : " + str4 + "<p/>"); //세종 대전
+	    document.write("남은 데이터 : " + kdata + "<p/>"); //서울 울산 강릉
+	    
+	    var p1=kdata.push("청주", "세종"); //맨 뒤에 데이터 추가
+	    document.write("데이터 : " + p1 + "<p/>"); //데이터 갯수만 출력
+	    document.write("남은 데이터 : " + kdata + "<p/>"); //서울 울산 강릉 청주 세종
+	    
+	    var p2=kdata.pop(); //맨 뒤에 데이터 삭제
+	    document.write("데이터 : " + p2 + "<p/>"); //세종
+	    document.write("남은 데이터 : " + kdata + "<p/>"); //서울 울산 강릉 청주
+	    
+	    var p3=kdata.unshift('청주', '세종'); //맨 앞에 추가
+	    document.write("데이터 : " + p3 + "<p/>"); //5
+	    document.write("남은 데이터 : " + kdata + "<p/>"); //청주 세종 서울 울산 청주
+	    
+	    var p4=kdata.shift('청주', '세종'); //맨 앞에 삭제
+	    document.write("데이터 : " + p4 + "<p/>"); //청주
+	    document.write("남은 데이터 : " + kdata + "<p/>"); // 세종 서울 울산 강릉 청주
+	</script>
+</body>
+</html>

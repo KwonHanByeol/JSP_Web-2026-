@@ -1,0 +1,34 @@
+-- 학사관리 프로젝트(정수 : number, 문자 : varchar2)
+-- 학생(학생번호:stdnum, 이름:stdname, 성별:gender, 주소:address, 전화:phone) - student
+-- 강좌(강좌번호:classnum, 학생번호:stdnum, 교수번호:pronum, 강좌명:classname, 강의실:classaddress, 강좌시간:classtime) - class
+-- 교수(교수번호:pronum, 학생번호:stdnum, 이름:proname, 성별progender, 주소:proaddress, 전화번호:phone) - professor
+
+create table student(
+stdnum number(10) primary key,
+stdname varchar2(20),
+gender varchar2(10),
+address varchar2(30),
+phone varchar2(20)
+);
+
+create table class(
+classnum number(20),
+stdnum number(20),
+pronum number(20),
+classname varchar2(20),
+classaddress varchar2(20),
+classtime varchar2(20),
+primary key(classnum),
+FOREIGN KEY(stdnum)REFERENCES student(stdnum),
+FOREIGN KEY(pronum)REFERENCES professor(proid)
+);
+
+create table professor(
+proid number(10),
+stdid number(10),
+proname varchar2(20),
+progender varchar2(10),
+proaddress varchar2(30),
+phone varchar2(10),
+primary key(proid)
+);

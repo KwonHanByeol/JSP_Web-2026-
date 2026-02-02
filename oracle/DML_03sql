@@ -1,0 +1,118 @@
+-- book테이블에서 가장 비싼 가격을 보이시오
+select * from book;
+select * from customer;
+
+select MAX(price)
+from book;
+
+-- book테이블에서 가장 비싼 가격의 도서이름과 가격을 보이시오
+select price, bookname
+from book
+where price=(select MAX(price)
+            from book);
+            
+-- 도서를 구매한 적이 있는 고객의 아이디
+select DISTINCT custid 
+from orders
+order by custid;
+
+-- 도서를 구매한 적이 있는 고객의 아이디와 이름을 보이시오
+select custid, name
+from customer
+where custid IN (select DISTINCT custid 
+                from orders);
+-- IN과 =의 차이: 값이 하나일때는 = , 여러개의 값을 반환할때는 IN
+
+-- =============================================================
+-- 내부조인
+select DISTINCT o.custid, c.name
+from customer c, orders o
+where c.custid = o.custid
+order by custid;
+
+-- 대한미디어에서 출판한 도서의 도서 아이디
+select bookid
+from book
+where publisher like '대한미디어';
+
+-- 구매한적이 있는 고객의 아이디
+select DISTINCT custid 
+from orders;
+
+-- 대한미디어에서 출판한 도서를 구매한 적이 잇는 고객의 이름과 고객아이디를 보이시오
+select name, custid
+from customer
+where custid in(select custid 
+                from orders
+                where bookid in(select bookid
+                                from book
+                                where publisher like '대한미디어'));
+                                
+-- EXISTS
+-- 주문고객의 구매내역
+select *
+from customer c, orders o
+where c.custid=o.custid;
+
+select name, bookname, saleprice, orderdate
+from customer c, orders o, book b
+where c.custid=o.custid and o.bookid=b.bookid;
+
+-- 주문 내역에 있는 고객의 이름과 주소를 보이시오
+-- 조인
+select DISTINCT name, address
+from customer c, orders o
+where c.custid = o.custid;
+
+select name, address
+from customer cs
+where EXISTS (select * 
+             from orders od 
+             where cs.custid = od.custid);
+             
+-- 집합연산
+-- 차집합(MINUS): 앞쿼리 결과에서 뒤 쿼리 결과를 제외, 
+-- 합집합(UNION): 두 쿼리를 합쳐서 출력 단,중복제거, 
+-- 합집합(UNION ALL): 두 쿼리를 합쳐서 출력 단,중복허용,
+-- 교집합(INTERSECT): 두 쿼리 결과중 공통된 데이터만 출력
+
+
+-- 합집합(UNION) 중복제거(시간 오래걸림)
+-- 도서를 주문한 고객과 특정 VIP 고객(박세리)을 모두 출력
+select name
+from customer
+where custid IN(select custid from orders)
+UNION
+select name
+from customer
+where custid =5;
+
+commit;
+
+-- 합집합(UNION ALL) 중복된 내용도 다 출력
+select name
+from customer
+where custid IN(select custid from orders) -- 도서를 주문한 고객
+UNION ALL
+select name
+from customer
+where custid =2;
+
+-- 교집합(INTERSECT)
+-- 도서를 주문한 고객 중 김연아 고객만
+select name
+from customer
+where custid IN(select custid from orders)
+INTERSECT
+select name
+from customer
+where name='김연아';
+
+-- 차집합(MINUS)
+-- 도서를 주문하지 않은 고객의 이름
+select name
+from customer
+MINUS
+select name
+from customer
+where custid IN(select custid from orders);

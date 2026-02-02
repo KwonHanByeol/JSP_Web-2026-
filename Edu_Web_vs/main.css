@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* 상단 네비 */
+.top-nav {
+  height: 60px;
+  background: #2f3b4f;
+  color: #f2c94c;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 32px;
+}
+
+.nav-menu a {
+  color: white;
+  margin: 0 8px;
+  font-size: 13px;
+}
+
+.nav-menu button {
+  margin-left: 6px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.link-btn {
+  background: gold;
+}
+
+.signin-btn {
+  background: #ddd;
+}
+
+.register-btn {
+  background: #111;
+  color: white;
+}
+
+/* 레이아웃 */
+.layout {
+  display: flex;
+  height: calc(100vh - 120px);
+}
+
+/* 사이드바 */
+.sidebar {
+  width: 220px;
+  background: #ffffff;
+  padding: 20px;
+  border-right: 1px solid #eee;
+}
+
+.menu-title {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.sidebar li {
+  list-style: none;
+  padding: 10px 0;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* 메인 */
+.main {
+  flex: 1;
+  position: relative;
+  padding: 20px;
+}
+
+.welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile img {
+  width: 36px;
+  border-radius: 50%;
+}
+
+/* 중앙 로고 */
+.center-logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0.15;
+}
+
+.center-logo img {
+  width: 380px;
+}
+
+/* 하단 */
+.footer {
+  height: 60px;
+  background: #2f3b4f;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.price {
+  font-size: 16px;
+}
+
+.price span {
+  font-size: 12px;
+}
+
+.footer-links span {
+  margin-left: 20px;
+  font-size: 13px;
+}

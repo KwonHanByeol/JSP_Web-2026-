@@ -1,0 +1,10 @@
+INDEX VERSION 1.4+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1096469173.index
+2346471068.index
+2737256032.index
+2110412401.index
+3923572144.index
+3934267649.index
+1893049354.index
+4040469364.index
+3122615134.index

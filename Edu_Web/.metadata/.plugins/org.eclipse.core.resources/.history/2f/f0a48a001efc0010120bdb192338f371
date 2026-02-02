@@ -1,0 +1,100 @@
+/* ===== 기구 선택 ===== */
+.equipment-section {
+  padding: 20px 0;
+}
+
+/* 제목도 가운데 */
+.equipment-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* ⭐ 두 컬럼 가운데 정렬 핵심 */
+.equipment-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 20px auto;
+}
+
+/* 카드 */
+.equipment-card {
+  width: 420px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+/* 필터 버튼 */
+.equipment-filter {
+  margin-bottom: 12px;
+}
+
+.filter-btn {
+  border: none;
+  padding: 6px 14px;
+  border-radius: 12px;
+  margin-right: 6px;
+  cursor: pointer;
+  background: #eee;
+  font-weight: 500;
+}
+
+.filter-btn.active {
+  background: #111;
+  color: #fff;
+}
+
+/* 운동 아이템 */
+.equipment-item {
+  display: flex;
+  align-items: center;
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  gap: 10px;
+}
+
+.equipment-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.equipment-name {
+  font-weight: bold;
+}
+
+.equipment-desc {
+  font-size: 13px;
+  color: #666;
+}
+
+.equipment-item img {
+  width: 80px;
+  margin-left: auto;
+}
+
+/* 루틴 시작 버튼 */
+.routine-start-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  background: #f5d400;
+  border: none;
+  border-radius: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.routine-start-btn:disabled {
+  background: #ddd;
+  cursor: not-allowed;
+}
+
+/* ⭐ 부모 컨테이너 중앙 기준 */
+.main-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}

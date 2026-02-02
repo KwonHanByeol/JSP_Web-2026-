@@ -1,0 +1,126 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>기구 선택</title>
+<link rel="stylesheet" href="./assets/css/defaultCss.css">
+<link rel="stylesheet" href="./assets/css/equipment.css?v=<%=System.currentTimeMillis()%>">
+</head>
+
+<body class="page-body">
+
+<%@ include file="./templets/header.jsp" %>
+
+<div class="layout">
+  <%@ include file="./templets/nav.jsp" %>
+
+  <main class="content">
+    <div class="main-container">
+      <!-- 기구 선택 -->
+      <section class="equipment-section">
+        <h1 class="equipment-title">기구 선택</h1>
+
+        <div class="equipment-wrapper">
+
+          <!-- 왼쪽 컬럼 -->
+          <div class="equipment-card">
+            <div class="equipment-filter">
+              <button class="active">초급</button>
+              <button>중급</button>
+              <button>고급</button>
+              <button>북마크</button>
+            </div>
+
+            <form>
+              <div class="equipment-item">
+                <input type="checkbox">
+                <div class="equipment-info">
+                  <div class="equipment-name">벤치프레스</div>
+                  <div class="equipment-desc">180 lbs x 5 REPS x 3 SETS</div>
+                </div>
+                <img src="./assets/img/bench.png">
+              </div>
+              <div class="equipment-item">
+                <input type="checkbox">
+                <div class="equipment-info">
+                  <div class="equipment-name">벤치프레스</div>
+                  <div class="equipment-desc">180 lbs x 5 REPS x 3 SETS</div>
+                </div>
+                <img src="./assets/img/bench.png">
+              </div>
+              <div class="equipment-item">
+                <input type="checkbox">
+                <div class="equipment-info">
+                  <div class="equipment-name">벤치프레스</div>
+                  <div class="equipment-desc">180 lbs x 5 REPS x 3 SETS</div>
+                </div>
+                <img src="./assets/img/bench.png">
+              </div>
+             
+              <button class="routine-start-btn">루틴 시작</button>
+            </form>
+          </div>
+
+          <!-- 오른쪽 컬럼 -->
+          <div class="equipment-card">
+            <div class="equipment-filter">
+              <button>초급</button>
+              <button class="active">중급</button>
+              <button>고급</button>
+              <button>북마크</button>
+            </div>
+
+            <form>
+              <div class="equipment-item">
+                <input type="checkbox">
+                <div class="equipment-info">
+                  <div class="equipment-name">랫풀다운</div>
+                  <div class="equipment-desc">180 lbs x 5 REPS x 3 SETS</div>
+                </div>
+                <img src="./assets/img/latpull.png">
+              </div>
+              <div class="equipment-item">
+                <input type="checkbox">
+                <div class="equipment-info">
+                  <div class="equipment-name">랫풀다운</div>
+                  <div class="equipment-desc">180 lbs x 5 REPS x 3 SETS</div>
+                </div>
+                <img src="./assets/img/latpull.png">
+              </div>
+              <div class="equipment-item">
+                <input type="checkbox">
+                <div class="equipment-info">
+                  <div class="equipment-name">랫풀다운</div>
+                  <div class="equipment-desc">180 lbs x 5 REPS x 3 SETS</div>
+                </div>
+                <img src="./assets/img/latpull.png">
+              </div>              
+
+              <button class="routine-start-btn">루틴 시작</button>
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 하단 가격 정보-->
+      <div class="main-footer">
+        <span class="price-tag">
+          <span class="price-dollar">$</span>
+          <span class="price-amount">80</span>
+          <span class="price-period">/mo</span>
+        </span>
+        <span class="price-plan">Zero to One Gym Pro</span>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<%@ include file="./templets/footer.jsp" %>
+
+</body>
+</html>
+
+    

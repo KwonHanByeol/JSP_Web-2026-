@@ -1,0 +1,249 @@
+/* ===== 페이지 배경 ===== */
+.page-body {
+  background: #f4f5f7;
+}
+.page-title {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+
+/* ===== 메인 컨테이너 ===== */
+.main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* ===== 타이틀 ===== */
+.equipment-title {
+  font-size: 32px;
+  font-weight: 800;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+/* ===== 두 카드 중앙 정렬 ===== */
+.equipment-center {
+  display: flex;
+  justify-content: center;
+}
+
+.equipment-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+/* ===== 카드 ===== */
+.equipment-card {
+  width: 460px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+/* ===== 필터 버튼 ===== */
+.equipment-filter {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #eee;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #111;
+  color: #fff;
+}
+
+/* ===== 운동 아이템 ===== */
+.equipment-item {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.equipment-item input {
+  margin-right: 12px;
+}
+
+.equipment-info {
+  flex: 1;
+}
+
+.equipment-name {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.equipment-desc {
+  font-size: 13px;
+  color: #666;
+}
+
+.equipment-item img {
+  width: 90px;
+}
+
+/* ===== 루틴 시작 버튼 ===== */
+.routine-start-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 16px;
+  border: none;
+  font-size: 16px;
+  font-weight: 800;
+  background: #ffe600;
+  cursor: pointer;
+}
+
+.routine-start-btn:disabled {
+  background: #e0e0e0;
+  cursor: not-allowed;
+}
+
+/* ===== 하단 가격 정보 ===== */
+.main-footer {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 15px 5px;
+  background-color: transparent;
+}
+
+.price-tag {
+  display: flex;
+  align-items: baseline;
+}
+
+.price-dollar {
+  font-size: 18px;
+  color: #333;
+  font-weight: 500;
+}
+
+.price-amount {
+  font-size: 42px;
+  font-weight: 700;
+  color: #333;
+}
+
+.price-period {
+  font-size: 14px;
+  color: #666;
+  margin-left: 2px;
+}
+
+.price-plan {
+  font-size: 14px;
+  color: #333;
+  font-weight: 600;
+}
+/* layout 구조 보정 */
+.layout {
+  display: flex;
+}
+
+/* 사이드바 제외 영역 중앙 정렬 */
+.content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* 실제 콘텐츠 영역 */
+.main-container {
+  width: 1200px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+/* layout */
+.layout {
+  display: flex;
+}
+
+/* ❗ content는 중앙 정렬하지 않음 */
+.content {
+  flex: 1;
+}
+
+/* 메인 컨테이너 */
+.main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* 제목은 왼쪽 */
+.equipment-title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+/* 🔥 카드 전체를 화면 중앙으로 */
+.equipment-center {
+  display: flex;
+  justify-content: center;
+}
+
+/* 카드 정렬 */
+.equipment-wrapper {
+  display: flex;
+  gap: 50px;
+}
+
+/* 카드 */
+.equipment-card {
+  width: 460px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+/* 버튼 */
+.filter-btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #eee;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #111;
+  color: #fff;
+}
+
+/* 루틴 버튼 */
+.routine-start-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 16px;
+  border: none;
+  font-weight: 800;
+  background: #ffe600;
+}
+
+.routine-start-btn:disabled {
+  background: #ddd;
+}
+

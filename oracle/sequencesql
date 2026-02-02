@@ -1,0 +1,70 @@
+-- 시퀀스
+
+create SEQUENCE SEQ_TEST
+start with 1
+INCREMENT by 1
+minvalue 1
+MAXVALUE 9999
+cycle NOCACHE; -- 속도향상
+
+/*
+start with: 시작
+increment by: 증가값
+minvalue: 임계구역의 최소값
+maxvalue: 임계구역의 최대값
+cycle: 9999까지 찍고 다시 1부터 시작
+nocycle: 반복 없음
+cache: 이전에 사용된 메모리 영역을 계속 유지함
+NOCACHE: 속도 향상
+*/
+
+-- 증가 시퀀스
+create table emp_seq(
+id number,
+name varchar(20),
+day timestamp with time zone default systimestamp
+);
+
+/*
+timestamp: date 자료형의 확장판(year, month, dat, hour,minute,second)
+with time zone: 표준시간(GMT) 시차적용
+default systimestamp: 로컬시스템 시간에 맞춤
+*/
+
+select * from emp_seq;
+
+-- 입력
+insert into emp_seq values(SEQ_TEST.nextval, '고경수', default);
+insert into emp_seq values(SEQ_TEST.nextval, '이다영', default);
+insert into emp_seq values(SEQ_TEST.nextval, '장지현', default);
+insert into emp_seq values(SEQ_TEST.nextval, '안정수', default);
+insert into emp_seq values(SEQ_TEST.nextval, '가은호', default);
+insert into emp_seq values(SEQ_TEST.nextval, '서지훈', default);
+
+-- 시퀀스 수정
+alter SEQUENCE SEQ_TEST INCREMENT BY 2;
+alter SEQUENCE SEQ_TEST MAXVALUE 1000;
+
+----------------------------------------------------------------
+-- 감소 시퀀스
+create SEQUENCE seq_test2
+start with 1000
+increment by -1
+minvalue 1
+maxvalue 1000
+nocache
+nocycle;
+
+
+create table emp_seq2(
+id number,
+name varchar(20),
+day timestamp with time zone default systimestamp
+);
+
+
+insert into emp_seq2 values(seq_test2.nextval, '김길동',default);
+insert into emp_seq2 values(seq_test2.nextval, '박수',default);
+insert into emp_seq2 values(seq_test2.nextval, '김치',default);
+
+select * from emp_seq2;

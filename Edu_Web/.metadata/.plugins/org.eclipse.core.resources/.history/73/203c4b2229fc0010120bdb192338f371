@@ -1,0 +1,74 @@
+/* layout */
+.layout {
+  display: flex;
+}
+
+/* ❗ content는 중앙 정렬하지 않음 */
+.content {
+  flex: 1;
+}
+
+/* 메인 컨테이너 */
+.main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* 제목은 왼쪽 */
+.equipment-title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+/* 🔥 카드 전체를 화면 중앙으로 */
+.equipment-center {
+  display: flex;
+  justify-content: center;
+}
+
+/* 카드 정렬 */
+.equipment-wrapper {
+  display: flex;
+  gap: 50px;
+}
+
+/* 카드 */
+.equipment-card {
+  width: 460px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+/* 버튼 */
+.filter-btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #eee;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #111;
+  color: #fff;
+}
+
+/* 루틴 버튼 */
+.routine-start-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 16px;
+  border: none;
+  font-weight: 800;
+  background: #ffe600;
+}
+
+.routine-start-btn:disabled {
+  background: #ddd;
+}

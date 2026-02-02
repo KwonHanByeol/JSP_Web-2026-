@@ -1,0 +1,70 @@
+select * from book;
+select * from orders;
+select * from customer;
+
+-- Book테이블에서 가격이(price) 20000원이상인 데이터의 도서이름, 출판사, 가격 출력
+select bookname, publisher, price
+from book
+where price >= 20000;
+
+-- book테이블에서 모든 도서의 도서이름과 가격만 출력
+select bookname,  price
+from book;
+
+-- book테이블에서 모든 도서의 출판사 출력
+select publisher
+from book;
+
+-- book테이블에서 모든 도서의 출판사 출력(단 중복제거)
+select DISTINCT publisher
+from book;
+
+-- 가격이 15000원 이상 23000원 이하인 도서의 모든 정보 출력(and)
+select *
+from book
+where price >= 15000 and price <= 23000;
+
+-- 가격이 15000원 이상 23000원 이하인 도서의 모든 정보 출력(Between)
+select *
+from book
+where price Between 15000 and 23000;
+
+-- book테이블에서 축구의 역사를 출간한 출판사와 도서의 가격을 보이시오
+select publisher, price
+from book
+where bookname='축구의 역사';
+
+select publisher, price
+from book
+where bookname like '축구의 역사';
+
+-- book테이블에서 야구에 관한 도서의 모든 정보를 보이시오
+select *
+from book
+where bookname like '%야구%';
+
+--집계
+--도서가격 합계
+select sum(price) 도서가격총액 -- 띄어쓰기 하면 ""안에 한글, 띄어쓰기 안하면 "" 안해도 됨
+from book;
+
+-- 도서가격 중 가장 비싼 도서의 가격
+select MAX(price) "도서 최고가"
+from book;
+
+--도서가격 중 가장 싼 도서의 가격
+select MIN(price) "도서 최저가"
+from book;
+
+-- 입고된 도서 갯수
+select count(bookid) 총도서의수
+from book;
+
+-- 고객이 주문한 도서의 총 판매액, 평균값, 최소값, 최대값, 판매수 을 구하시오.
+select
+    sum(saleprice) as Total,
+    MAX(saleprice) as Maxumum,
+    MIN(saleprice) as Minumum,
+    ROUND(AVG(saleprice),2) as Average,
+    count(orderid) as Count
+from orders;

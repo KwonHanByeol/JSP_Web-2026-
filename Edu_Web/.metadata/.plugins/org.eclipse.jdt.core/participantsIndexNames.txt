@@ -1,0 +1,25 @@
+INDEX VERSION 1.134
+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3606447845.index
+\Web_Edu_Step2\src\main\java
+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1924307776.index
+\SemiProject\src\main\java
+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\4040469364.index
+\Web_Edu_Step2\src\main\java
+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1700289797.index
+\SemiProject\src\main\java
+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\676869388.index
+\Web_Edu_Step2\src\main\java
+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1066771408.index
+\Web_Edu_Step2\src\main\java
+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\780673608.index
+\SemiProject\src\main\java
+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\917955988.index
+\Web_Edu_Step2\src\main\java
+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2716939891.index
+\Web_Edu_Step2\src\main\java
+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1217565510.index
+\Web_Edu_Step2\src\main\java
+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2795303530.index
+\Web_Edu_Step2\src\main\java
+C:\gabia\Edu_Web\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\812374103.index
+\SemiProject\src\main\java

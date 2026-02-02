@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>08_Function</title>
+</head>
+<body>
+	<script>
+     //z === undefined
+     function add(x,y,z) {
+         var sum
+         if(y === undefined && z === undefined){
+			 sum = x;
+		 }
+		 else if(z === undefined){
+			 sum = x + y;
+		 }
+		 else{
+			 sum = x + y + z;
+		 }
+         return sum; 	 
+      }
+     var r1=add(1)
+     var r2=add(2,3)
+     var r3=add(2,3,4)
+     
+     document.write("함수 호출 인자 있음 : " + r1 + "<p/>");
+     document.write("함수 호출 인자 있음 : " + r2 + "<p/>");
+     document.write("함수 호출 인자 있음 : " + r3 + "<p/>");
+     
+	</script>
+	
+</body>
+</html>

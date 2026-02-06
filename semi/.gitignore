@@ -1,0 +1,24 @@
+# ===== 민감한 정보 (절대 커밋 금지!) =====
+**/config.properties
+**/SemiProject.sql
+**/*.zip
+**/MANIFEST.MF
+
+# ===== 이클립스 설정 파일 =====
+.classpath
+.project
+**/.settings/
+.settings
+
+# ===== 빌드 결과물 =====
+**/build/classes/
+**/build/
+target/
+bin/
+
+# ===== 기타 =====
+*.class
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
